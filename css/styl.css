@@ -1,0 +1,49 @@
+*{
+    padding: 0px;
+    box-sizing: border-box;
+    margin: 0px;
+
+}
+
+
+.inaayat{
+    width: 300px;
+    height: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    color: green;
+    margin: 20px auto;
+    margin-left: 50px;
+    box-shadow: 2px 3px 2px 3px green ;
+  
+
+}
+.abcd{
+    width: 300px;
+    height: 30px ;
+    border-radius: 10px;
+    color: green;
+    margin-left: 50px auto;
+    border: 2px solid red;
+
+    margin-left: 50px;
+    box-shadow: 2px 3px 2px 3px green ;
+}
+.main{
+    width: 600px;
+    height: 600px;
+    padding: 20px;
+    margin: 50px auto;
+    border: 2px solid red;
+}
+.inaayat1{
+    width: 300px;
+    height: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    color: green;
+    margin: 20px auto;
+    margin-left: 50px;
+    resize: none;
+    box-shadow: 2px 3px 2px 3px green ;
+}

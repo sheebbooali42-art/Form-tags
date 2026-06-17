@@ -1,0 +1,79 @@
+<html lang="en">
+<head>
+<link rel="stylesheet" href="css/styl.css">
+    <title>Document</title>
+</head>
+<body>
+
+<form>
+<h3>enquary form </h3>
+
+<div>
+    <label for=""> name</label>
+    <input type="text"  pattern="[a-zA-Z ]{2,70}" placeholder="inter your name " class="inputTag"/>
+</div>
+
+<div>
+    <label for=""> gender</label>
+  <input type="radio" name="gender"/>male
+  <input type="radio" name="gender"/>female
+</div>
+<div>
+<label for="">email</label>
+<input type="email"  placeholder="inter your gmail"   class="inputTag"/>
+
+</div>
+
+ <div>
+<label for="">phone</label>
+<input type="tel" pattern="[0-9]{10}"  placeholder="inter your number"   class="inputTag"/>
+
+</div>
+
+<div>
+    <label for="">country</label>
+    <select class="inputTag">
+        <option > select state</option>
+        <optgroup label="india">
+<option > up</option>
+<option > delhi</option>
+<option > rajsthan</option>
+<option > bihar</option>
+<option > hariyana</option>
+
+        </optgroup>
+        
+<optgroup label="usa">
+    <option > up</option>
+<option > delhi</option>
+<option > rajsthan</option>
+<option > bihar</option>
+<option > hariyana</option>
+</optgroup>
+        
+        <optgroup label="srilanka">
+            <option > up</option>
+<option > delhi</option>
+<option > rajsthan</option>
+<option > bihar</option>
+<option > hariyana</option>
+        </optgroup>
+        
+    </select>
+ 
+    <select class="inputTag">
+        <option >india</option>
+        <option >usa</option>
+        <option >srilanka</option>
+</select>
+</div>
+ <div>
+    <input type="submit" value="save"/>
+ </div>
+
+
+</form>
+
+
+</body>
+</html>
